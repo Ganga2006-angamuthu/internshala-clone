@@ -1,0 +1,6 @@
+{
+  "name": "Intern Area",
+  "description": "An advanced internship and job search platform featuring a Public Space, Resume Builder, Subscription models, Login History tracking, and multi-language support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,238 @@
+.payment-history {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.payment-history__loading {
+  text-align: center;
+  padding: 2rem;
+  color: #666;
+}
+
+.payment-history__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.payment-history__header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #1a1a1a;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.filter-btn {
+  padding: 0.5rem 1rem;
+  background-color: #f0f0f0;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #666;
+  transition: all 0.3s;
+}
+
+.filter-btn:hover {
+  border-color: #0066cc;
+  background-color: #f9f9f9;
+}
+
+.filter-btn.active {
+  background-color: #0066cc;
+  color: white;
+  border-color: #0066cc;
+}
+
+.payment-history__error {
+  background-color: #ffeaea;
+  color: #d32f2f;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.payment-history__list {
+  margin-bottom: 2rem;
+}
+
+.payment-history__empty {
+  text-align: center;
+  padding: 2rem;
+  color: #999;
+  background-color: #f9f9f9;
+  border-radius: 6px;
+}
+
+.payment-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  margin-bottom: 0.75rem;
+  transition: all 0.3s;
+}
+
+.payment-item:hover {
+  border-color: #0066cc;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.payment-item__icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.payment-item__details {
+  flex: 1;
+}
+
+.payment-item__description {
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 0.25rem 0;
+}
+
+.payment-item__invoice {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0;
+}
+
+.payment-item__date {
+  font-size: 0.85rem;
+  color: #999;
+  margin: 0;
+}
+
+.payment-item__info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.payment-item__amount {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0066cc;
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+}
+
+.payment-item__amount .currency {
+  font-size: 1rem;
+}
+
+.payment-item__amount .amount {
+  font-size: 1.2rem;
+}
+
+.status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.status-badge--completed {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-badge--pending {
+  background-color: #fff3e0;
+  color: #e65100;
+}
+
+.status-badge--failed {
+  background-color: #fce4ec;
+  color: #c2185b;
+}
+
+.download-btn {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  transition: transform 0.3s;
+}
+
+.download-btn:hover {
+  transform: scale(1.2);
+}
+
+.payment-history__summary {
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  padding: 1.5rem;
+}
+
+.payment-history__summary h4 {
+  margin: 0 0 1rem 0;
+  color: #1a1a1a;
+}
+
+.summary-stats {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.summary-stat {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.summary-stat .label {
+  font-weight: 600;
+  color: #666;
+}
+
+.summary-stat .value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0066cc;
+}
+
+@media (max-width: 768px) {
+  .payment-history__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .filter-buttons {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .payment-item {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .payment-item__info {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .summary-stats {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}

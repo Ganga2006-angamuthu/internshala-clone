@@ -1,0 +1,25 @@
+{
+  "name": "internshala-clone-backend",
+  "version": "1.0.0",
+  "description": "Backend for Internshala Clone with social, payments, and resume features",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.0.0",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.0.3",
+    "nodemailer": "^6.9.1",
+    "pdfkit": "^0.13.0",
+    "razorpay": "^2.8.1",
+    "ua-parser-js": "^1.0.35",
+    "crypto": "^1.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  }
+}

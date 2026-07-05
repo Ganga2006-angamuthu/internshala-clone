@@ -1,0 +1,137 @@
+.app-counter {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1.5rem;
+}
+
+.app-counter__loading,
+.app-counter__error {
+  padding: 1rem;
+  text-align: center;
+  color: #666;
+}
+
+.app-counter__error {
+  background-color: #ffeaea;
+  color: #d32f2f;
+  border-radius: 6px;
+}
+
+.app-counter__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.app-counter__header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #1a1a1a;
+}
+
+.app-counter__plan {
+  background-color: #e3f2fd;
+  color: #1565c0;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.app-counter__stats {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.stat {
+  flex: 1;
+  min-width: 120px;
+  padding: 1rem;
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.stat__label {
+  display: block;
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.stat__value {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #0066cc;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.progress-bar__fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0066cc, #0052a3);
+  transition: width 0.3s ease;
+}
+
+.app-counter__reset-date {
+  font-size: 0.9rem;
+  color: #666;
+  text-align: center;
+  padding: 0.75rem;
+  background-color: #f0f8ff;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.app-counter__reset-date p {
+  margin: 0;
+}
+
+.app-counter__upgrade-prompt {
+  background-color: #fff3cd;
+  border-left: 4px solid #ffc107;
+  padding: 1rem;
+  border-radius: 4px;
+  color: #856404;
+}
+
+.app-counter__upgrade-prompt p {
+  margin: 0.5rem 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .app-counter {
+    padding: 1rem;
+  }
+
+  .app-counter__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .app-counter__stats {
+    gap: 1rem;
+  }
+
+  .stat {
+    flex: 1 1 auto;
+  }
+}

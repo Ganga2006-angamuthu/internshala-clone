@@ -1,0 +1,124 @@
+.language-switcher {
+  position: relative;
+  display: inline-block;
+}
+
+.language-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #333;
+  transition: all 0.3s;
+}
+
+.language-btn:hover:not(:disabled) {
+  border-color: #0066cc;
+  background-color: #f9f9f9;
+}
+
+.language-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.language-btn .flag {
+  font-size: 1.2rem;
+}
+
+.language-btn .lang-name {
+  min-width: 100px;
+  text-align: left;
+}
+
+.language-btn .chevron {
+  font-size: 0.7rem;
+  margin-left: 0.25rem;
+}
+
+.language-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  margin-top: 0.25rem;
+  z-index: 1000;
+  overflow: hidden;
+  min-width: 220px;
+}
+
+.language-option {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: white;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  text-align: left;
+  transition: all 0.2s;
+}
+
+.language-option:hover:not(:disabled) {
+  background-color: #f5f5f5;
+}
+
+.language-option.active {
+  background-color: #e3f2fd;
+  color: #0066cc;
+}
+
+.language-option:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.language-option .flag {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.language-option .name {
+  flex: 1;
+}
+
+.language-option .check {
+  font-size: 1rem;
+  color: #0066cc;
+}
+
+@media (max-width: 768px) {
+  .language-btn .lang-name {
+    display: none;
+  }
+
+  .language-btn {
+    padding: 0.5rem;
+  }
+
+  .language-btn .flag {
+    margin: 0;
+  }
+
+  .language-dropdown {
+    position: fixed;
+    top: auto;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    border-radius: 12px 12px 0 0;
+    min-width: auto;
+  }
+}

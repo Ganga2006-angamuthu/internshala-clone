@@ -1,0 +1,346 @@
+.resume-builder {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.resume-builder__loading {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+}
+
+.resume-builder__header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.resume-builder__header h1 {
+  font-size: 2rem;
+  color: #1a1a1a;
+  margin: 0 0 0.5rem 0;
+}
+
+.resume-builder__header p {
+  font-size: 1.1rem;
+  color: #666;
+  margin: 0;
+}
+
+.premium-required {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 12px;
+  padding: 3rem;
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.premium-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.premium-required h2 {
+  color: #1a1a1a;
+  margin: 0 0 1rem 0;
+}
+
+.premium-required p {
+  color: #666;
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+.premium-required .cost {
+  font-size: 1.3rem;
+  color: #0066cc;
+  font-weight: 600;
+  margin: 1rem 0 1.5rem 0;
+}
+
+.upgrade-btn {
+  padding: 0.875rem 2rem;
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.upgrade-btn:hover {
+  background-color: #0052a3;
+  transform: translateY(-2px);
+}
+
+.error-message {
+  background-color: #ffeaea;
+  color: #d32f2f;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #d32f2f;
+}
+
+.payment-section {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.payment-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.payment-header h2 {
+  color: #1a1a1a;
+  margin: 0 0 0.5rem 0;
+}
+
+.payment-header p {
+  color: #666;
+  margin: 0;
+}
+
+.resume-preview-container {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.payment-details {
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.detail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  font-size: 1.1rem;
+}
+
+.detail .label {
+  font-weight: 600;
+  color: #666;
+}
+
+.detail .value {
+  color: #0066cc;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.payment-btn {
+  width: 100%;
+  padding: 0.875rem;
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-bottom: 1rem;
+}
+
+.payment-btn:hover:not(:disabled) {
+  background-color: #0052a3;
+}
+
+.payment-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.otp-verification {
+  background-color: #f0f8ff;
+  border: 2px solid #0066cc;
+  border-radius: 6px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.otp-verification label {
+  display: block;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.otp-input-group {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.otp-input-group input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  text-align: center;
+  letter-spacing: 0.2em;
+}
+
+.otp-input-group input:focus {
+  outline: none;
+  border-color: #0066cc;
+  box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1);
+}
+
+.verify-btn {
+  padding: 0.75rem 1.5rem;
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.verify-btn:hover:not(:disabled) {
+  background-color: #0052a3;
+}
+
+.verify-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.back-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #f0f0f0;
+  color: #666;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.back-btn:hover:not(:disabled) {
+  background-color: #e0e0e0;
+}
+
+.back-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.completion-section {
+  text-align: center;
+}
+
+.success-message {
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.success-icon {
+  font-size: 3rem;
+  color: #2e7d32;
+  margin-bottom: 1rem;
+}
+
+.success-message h2 {
+  color: #2e7d32;
+  margin: 0 0 0.5rem 0;
+}
+
+.success-message p {
+  color: #558b2f;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.download-btn,
+.new-resume-btn {
+  padding: 0.875rem 2rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.download-btn {
+  background-color: #0066cc;
+  color: white;
+}
+
+.download-btn:hover {
+  background-color: #0052a3;
+  transform: translateY(-2px);
+}
+
+.new-resume-btn {
+  background-color: #f0f0f0;
+  color: #666;
+  border: 1px solid #e0e0e0;
+}
+
+.new-resume-btn:hover {
+  background-color: #e0e0e0;
+}
+
+@media (max-width: 768px) {
+  .resume-builder {
+    padding: 1rem;
+  }
+
+  .resume-builder__header h1 {
+    font-size: 1.5rem;
+  }
+
+  .premium-required {
+    padding: 1.5rem;
+  }
+
+  .payment-section {
+    padding: 1rem;
+  }
+
+  .otp-input-group {
+    flex-direction: column;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .download-btn,
+  .new-resume-btn {
+    width: 100%;
+  }
+}
